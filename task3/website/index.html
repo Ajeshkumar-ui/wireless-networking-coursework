@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A student networking demonstration exploring wireless mobility, software defined networks and cloud access.">
+  <meta name="coursework-page" content="campus-network-portal-v1">
+  <title>Campus Network Portal | 7COM2008</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="brand" href="#main">Campus Network Portal</a>
+    <nav aria-label="Main navigation">
+      <a href="#wireless">Wireless</a><a href="#sdn">SDN</a><a href="#cloud">Cloud</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="intro" aria-labelledby="title">
+      <p class="eyebrow">7COM2008 · Networking project · 2026/27</p>
+      <h1>One campus.<br>Three ways to connect.</h1>
+      <p class="lead">Explore how mobile devices, programmable networks and cloud services work together to keep information within reach.</p>
+      <a class="button" href="#wireless">Explore the network</a>
+      <p class="note">Student demonstration website. This is an educational project, not an official university service.</p>
+    </section>
+    <section class="network" aria-labelledby="journey">
+      <div class="section-heading"><p class="eyebrow">From device to destination</p><h2 id="journey">Follow a connection</h2></div>
+      <ol class="path">
+        <li><strong>Your device</strong><span>A laptop or mobile station joins a local network.</span></li>
+        <li><strong>The campus</strong><span>Access points and switches carry traffic between rooms.</span></li>
+        <li><strong>The cloud</strong><span>A public web service delivers content over HTTPS.</span></li>
+      </ol>
+    </section>
+    <section class="topic" id="wireless" aria-labelledby="wireless-title">
+      <p class="eyebrow">Wireless mobility</p>
+      <div><h2 id="wireless-title">Stay connected while moving.</h2><p>A mobile station can reassociate from one access point to another as its position changes. Shared network credentials allow it to join the destination access point.</p><p>Reassociation can interrupt delivery. Connectivity, packet loss and jitter help explain the user's experience during movement.</p></div>
+    </section>
+    <section class="topic" id="sdn" aria-labelledby="sdn-title">
+      <p class="eyebrow">Software defined networking</p>
+      <div><h2 id="sdn-title">Give the network a control plane.</h2><p>An SDN controller discovers devices and links, and programs forwarding rules in switches. A ring provides alternate physical paths between lecture rooms and a server room.</p><p>Forwarding must handle that redundancy without allowing persistent loops. Discovery and connectivity checks establish whether the emulated network behaves as intended.</p></div>
+    </section>
+    <section class="topic" id="cloud" aria-labelledby="cloud-title">
+      <p class="eyebrow">Cloud access</p>
+      <div><h2 id="cloud-title">Bring a public service to a private network.</h2><p>Network address translation lets a privately addressed host reach internet services. DNS resolves the website's name, and HTTPS transports the page.</p><p>This lightweight page uses ordinary HTML and CSS, so its content can also be read in a text browser.</p></div>
+    </section>
+  </main>
+  <footer><p>Campus Network Portal</p><p>Wireless Mobile and Cloud Networking · Academic demonstration</p></footer>
+</body>
+</html>

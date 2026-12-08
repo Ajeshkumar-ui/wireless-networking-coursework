@@ -1,0 +1,11 @@
+Connected to 02:00:00:00:01:02 (on udp-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 155465800 bytes (103632 packets)
+	TX: 3415 bytes (33 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100

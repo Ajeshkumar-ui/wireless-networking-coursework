@@ -1,0 +1,2681 @@
+experiment_t=0.115s sta1 kernel confirmed ap1; stale entries cleared.
+
+experiment_t=0.139s client_elapsed=0.175s position=(25.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:01 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2412.0
+	RX: 46052 bytes (769 packets)
+	TX: 210861 bytes (162 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=0.777s client_elapsed=0.831s position=(25.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:01 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2412.0
+	RX: 46724 bytes (781 packets)
+	TX: 1060011 bytes (717 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=2.084s client_elapsed=2.106s position=(25.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:01 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2412.0
+	RX: 48068 bytes (805 packets)
+	TX: 2718531 bytes (1801 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=3.429s client_elapsed=3.453s position=(25.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:01 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2412.0
+	RX: 49636 bytes (833 packets)
+	TX: 4467321 bytes (2944 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=4.805s client_elapsed=4.838s position=(25.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:01 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2412.0
+	RX: 51092 bytes (859 packets)
+	TX: 6269661 bytes (4122 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=6.448s client_elapsed=6.475s position=(25.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:01 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2412.0
+	RX: 52884 bytes (891 packets)
+	TX: 8379531 bytes (5501 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=7.049s client_elapsed=7.092s position=(25.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:01 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2412.0
+	RX: 53556 bytes (903 packets)
+	TX: 9178191 bytes (6023 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=7.687s client_elapsed=7.728s position=(25.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:01 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2412.0
+	RX: 54228 bytes (915 packets)
+	TX: 10012041 bytes (6568 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=9.201s client_elapsed=9.249s position=(25.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:01 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2412.0
+	RX: 55908 bytes (945 packets)
+	TX: 11976561 bytes (7852 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=9.805s client_elapsed=9.849s position=(25.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:01 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2412.0
+	RX: 56580 bytes (957 packets)
+	TX: 12764511 bytes (8367 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=10.423s client_elapsed=10.464s position=(27.4, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:01 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2412.0
+	RX: 57252 bytes (969 packets)
+	TX: 13553991 bytes (8883 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=11.936s client_elapsed=11.956s position=(33.4, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:01 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2412.0
+	RX: 58932 bytes (999 packets)
+	TX: 15411411 bytes (10097 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=13.461s client_elapsed=13.487s position=(39.4, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:01 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2412.0
+	RX: 60612 bytes (1029 packets)
+	TX: 17238231 bytes (11291 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=14.874s client_elapsed=14.910s position=(45.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:01 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2412.0
+	RX: 62180 bytes (1057 packets)
+	TX: 18832491 bytes (12333 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+experiment_t=16.354s sta1 SSF driver roam to ap2 (0): OK
+
+experiment_t=16.381s client_elapsed=16.419s position=(51.4, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:01 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2412.0
+	RX: 64428 bytes (1085 packets)
+	TX: 20439551 bytes (13389 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+experiment_t=18.080s sta1 kernel confirmed ap2; stale entries cleared.
+
+experiment_t=18.094s client_elapsed=18.140s position=(58.199999999999996, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 2561 bytes (39 packets)
+	TX: 525669 bytes (351 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=18.695s client_elapsed=18.709s position=(60.6, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 3233 bytes (51 packets)
+	TX: 1235589 bytes (815 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=19.298s client_elapsed=19.352s position=(63.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 3905 bytes (63 packets)
+	TX: 2028129 bytes (1333 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=19.939s client_elapsed=19.967s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 4577 bytes (75 packets)
+	TX: 2816079 bytes (1848 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=20.994s client_elapsed=21.053s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 5697 bytes (95 packets)
+	TX: 4223679 bytes (2768 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=21.517s client_elapsed=21.575s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 6369 bytes (107 packets)
+	TX: 4901469 bytes (3211 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=22.043s client_elapsed=22.101s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 6929 bytes (117 packets)
+	TX: 5583849 bytes (3657 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=22.610s client_elapsed=22.666s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 7489 bytes (127 packets)
+	TX: 6319779 bytes (4138 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=23.175s client_elapsed=23.232s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 8161 bytes (139 packets)
+	TX: 7051119 bytes (4616 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=23.698s client_elapsed=23.756s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 8862 bytes (150 packets)
+	TX: 7728909 bytes (5059 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=24.226s client_elapsed=24.285s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 9422 bytes (160 packets)
+	TX: 8414349 bytes (5507 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=24.800s client_elapsed=24.859s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 10094 bytes (172 packets)
+	TX: 9159459 bytes (5994 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=25.325s client_elapsed=25.383s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 10654 bytes (182 packets)
+	TX: 9838779 bytes (6438 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=25.845s client_elapsed=25.904s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 11214 bytes (192 packets)
+	TX: 10515039 bytes (6880 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=26.382s client_elapsed=26.441s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 11774 bytes (202 packets)
+	TX: 11211189 bytes (7335 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=26.907s client_elapsed=26.966s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 12438 bytes (213 packets)
+	TX: 11892039 bytes (7780 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=27.430s client_elapsed=27.489s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 12998 bytes (223 packets)
+	TX: 12569829 bytes (8223 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=27.961s client_elapsed=28.019s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 13558 bytes (233 packets)
+	TX: 13258329 bytes (8673 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=28.493s client_elapsed=28.551s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 14230 bytes (245 packets)
+	TX: 13948359 bytes (9124 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=29.033s client_elapsed=29.091s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 14790 bytes (255 packets)
+	TX: 14647569 bytes (9581 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=29.569s client_elapsed=29.626s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 15350 bytes (265 packets)
+	TX: 15342189 bytes (10035 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=30.093s client_elapsed=30.150s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 15910 bytes (275 packets)
+	TX: 16023039 bytes (10480 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=30.622s client_elapsed=30.680s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 16574 bytes (286 packets)
+	TX: 16708567 bytes (10929 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=31.143s client_elapsed=31.202s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 17246 bytes (298 packets)
+	TX: 17384827 bytes (11371 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=31.665s client_elapsed=31.724s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 17806 bytes (308 packets)
+	TX: 18062617 bytes (11814 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=32.199s client_elapsed=32.257s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 18366 bytes (318 packets)
+	TX: 18754177 bytes (12266 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=32.730s client_elapsed=32.788s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 18926 bytes (328 packets)
+	TX: 19442677 bytes (12716 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=33.284s client_elapsed=33.343s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 19486 bytes (338 packets)
+	TX: 20161777 bytes (13186 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=33.809s client_elapsed=33.866s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 20158 bytes (350 packets)
+	TX: 20842627 bytes (13631 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=34.335s client_elapsed=34.394s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 20718 bytes (360 packets)
+	TX: 21525007 bytes (14077 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=34.860s client_elapsed=34.919s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 21278 bytes (370 packets)
+	TX: 22205857 bytes (14522 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=35.383s client_elapsed=35.441s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 21838 bytes (380 packets)
+	TX: 22883647 bytes (14965 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=35.956s client_elapsed=36.012s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 22510 bytes (392 packets)
+	TX: 23625697 bytes (15450 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=36.480s client_elapsed=36.538s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 23070 bytes (402 packets)
+	TX: 24306547 bytes (15895 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=37.008s client_elapsed=37.066s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 23630 bytes (412 packets)
+	TX: 24990457 bytes (16342 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=37.531s client_elapsed=37.589s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 24190 bytes (422 packets)
+	TX: 25669777 bytes (16786 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=38.080s client_elapsed=38.138s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 24750 bytes (432 packets)
+	TX: 26381227 bytes (17251 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=38.618s client_elapsed=38.675s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 25422 bytes (444 packets)
+	TX: 27078907 bytes (17707 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=39.200s client_elapsed=39.256s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 25982 bytes (454 packets)
+	TX: 27833197 bytes (18200 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=39.723s client_elapsed=39.781s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 26542 bytes (464 packets)
+	TX: 28510987 bytes (18643 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=40.254s client_elapsed=40.311s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 27214 bytes (476 packets)
+	TX: 29199487 bytes (19093 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=40.791s client_elapsed=40.848s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 27774 bytes (486 packets)
+	TX: 29897167 bytes (19549 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=41.303s client_elapsed=41.359s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 28334 bytes (496 packets)
+	TX: 30559657 bytes (19982 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=41.808s client_elapsed=41.867s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 28894 bytes (506 packets)
+	TX: 31216027 bytes (20411 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=42.347s client_elapsed=42.406s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 29454 bytes (516 packets)
+	TX: 31915237 bytes (20868 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=42.869s client_elapsed=42.928s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 30014 bytes (526 packets)
+	TX: 32593027 bytes (21311 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=43.391s client_elapsed=43.450s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 30574 bytes (536 packets)
+	TX: 33269287 bytes (21753 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=43.934s client_elapsed=43.992s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 31134 bytes (546 packets)
+	TX: 33973087 bytes (22213 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=44.461s client_elapsed=44.519s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 31806 bytes (558 packets)
+	TX: 34656997 bytes (22660 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=44.984s client_elapsed=45.043s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 32366 bytes (568 packets)
+	TX: 35334787 bytes (23103 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=45.514s client_elapsed=45.573s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 32926 bytes (578 packets)
+	TX: 36021757 bytes (23552 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=46.041s client_elapsed=46.099s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 33486 bytes (588 packets)
+	TX: 36705667 bytes (23999 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=46.574s client_elapsed=46.632s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 34046 bytes (598 packets)
+	TX: 37397227 bytes (24451 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=47.168s client_elapsed=47.222s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 34718 bytes (610 packets)
+	TX: 38166817 bytes (24954 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=47.705s client_elapsed=47.763s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 35278 bytes (620 packets)
+	TX: 38862967 bytes (25409 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=48.210s client_elapsed=48.269s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 35838 bytes (630 packets)
+	TX: 39519337 bytes (25838 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=48.780s client_elapsed=48.837s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 36510 bytes (642 packets)
+	TX: 40256797 bytes (26320 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=49.305s client_elapsed=49.364s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 37070 bytes (652 packets)
+	TX: 40939177 bytes (26766 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=49.841s client_elapsed=49.898s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 37630 bytes (662 packets)
+	TX: 41632267 bytes (27219 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=50.374s client_elapsed=50.432s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 38190 bytes (672 packets)
+	TX: 42325357 bytes (27672 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=50.883s client_elapsed=50.941s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 38750 bytes (682 packets)
+	TX: 42984787 bytes (28103 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=51.456s client_elapsed=51.514s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 39422 bytes (694 packets)
+	TX: 43728367 bytes (28589 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=51.986s client_elapsed=52.043s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 39982 bytes (704 packets)
+	TX: 44415337 bytes (29038 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=52.514s client_elapsed=52.572s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 40542 bytes (714 packets)
+	TX: 45099247 bytes (29485 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=53.176s client_elapsed=53.228s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 41326 bytes (728 packets)
+	TX: 45957577 bytes (30046 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=53.700s client_elapsed=53.758s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 41886 bytes (738 packets)
+	TX: 46638427 bytes (30491 packets)
+	signal: -36 dBm
+	rx bitrate: 2.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=54.243s client_elapsed=54.300s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 42522 bytes (749 packets)
+	TX: 47342287 bytes (30952 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=54.782s client_elapsed=54.840s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 43082 bytes (759 packets)
+	TX: 48041497 bytes (31409 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=55.311s client_elapsed=55.369s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 43754 bytes (771 packets)
+	TX: 48728467 bytes (31858 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=55.847s client_elapsed=55.902s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 44314 bytes (781 packets)
+	TX: 49423087 bytes (32312 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=56.378s client_elapsed=56.436s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 44874 bytes (791 packets)
+	TX: 50110057 bytes (32761 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=56.997s client_elapsed=57.047s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 45546 bytes (803 packets)
+	TX: 50913307 bytes (33286 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=57.672s client_elapsed=57.730s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 46330 bytes (817 packets)
+	TX: 51789997 bytes (33859 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=58.191s client_elapsed=58.250s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 46890 bytes (827 packets)
+	TX: 52463197 bytes (34299 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=58.712s client_elapsed=58.771s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 47450 bytes (837 packets)
+	TX: 53139457 bytes (34741 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=59.244s client_elapsed=59.302s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 48010 bytes (847 packets)
+	TX: 53827957 bytes (35191 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=59.766s client_elapsed=59.824s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 48570 bytes (857 packets)
+	TX: 54504217 bytes (35633 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=60.287s client_elapsed=60.345s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 49130 bytes (867 packets)
+	TX: 55180477 bytes (36075 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=60.810s client_elapsed=60.868s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 49690 bytes (877 packets)
+	TX: 55858267 bytes (36518 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=61.336s client_elapsed=61.394s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 50250 bytes (887 packets)
+	TX: 56540647 bytes (36964 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=61.873s client_elapsed=61.931s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 50922 bytes (899 packets)
+	TX: 57238327 bytes (37420 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=62.417s client_elapsed=62.475s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 51482 bytes (909 packets)
+	TX: 57942127 bytes (37880 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=62.945s client_elapsed=63.003s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 52042 bytes (919 packets)
+	TX: 58627567 bytes (38328 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=63.479s client_elapsed=63.537s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 52602 bytes (929 packets)
+	TX: 59319127 bytes (38780 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=64.010s client_elapsed=64.065s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 53274 bytes (941 packets)
+	TX: 60006097 bytes (39229 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=64.533s client_elapsed=64.592s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 53834 bytes (951 packets)
+	TX: 60686947 bytes (39674 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=65.052s client_elapsed=65.110s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 54394 bytes (961 packets)
+	TX: 61360147 bytes (40114 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=65.581s client_elapsed=65.639s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 54954 bytes (971 packets)
+	TX: 62045587 bytes (40562 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=66.101s client_elapsed=66.160s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 55514 bytes (981 packets)
+	TX: 62721847 bytes (41004 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=66.630s client_elapsed=66.688s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 56074 bytes (991 packets)
+	TX: 63405757 bytes (41451 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=67.150s client_elapsed=67.208s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 56634 bytes (1001 packets)
+	TX: 64080487 bytes (41892 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=67.671s client_elapsed=67.729s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 57194 bytes (1011 packets)
+	TX: 64756747 bytes (42334 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=68.203s client_elapsed=68.260s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 57754 bytes (1021 packets)
+	TX: 65445247 bytes (42784 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=68.728s client_elapsed=68.787s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 58426 bytes (1033 packets)
+	TX: 66127627 bytes (43230 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=69.255s client_elapsed=69.312s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 58986 bytes (1043 packets)
+	TX: 66808477 bytes (43675 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=69.785s client_elapsed=69.844s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 59546 bytes (1053 packets)
+	TX: 67498507 bytes (44126 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=70.326s client_elapsed=70.385s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 60106 bytes (1063 packets)
+	TX: 68200777 bytes (44585 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=70.856s client_elapsed=70.913s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 60666 bytes (1073 packets)
+	TX: 68886217 bytes (45033 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=71.374s client_elapsed=71.433s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 61226 bytes (1083 packets)
+	TX: 69559417 bytes (45473 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=71.893s client_elapsed=71.952s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 61898 bytes (1095 packets)
+	TX: 70232617 bytes (45913 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=72.417s client_elapsed=72.475s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 62458 bytes (1105 packets)
+	TX: 70910407 bytes (46356 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=72.939s client_elapsed=72.998s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 63018 bytes (1115 packets)
+	TX: 71588197 bytes (46799 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=73.465s client_elapsed=73.524s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 63578 bytes (1125 packets)
+	TX: 72270577 bytes (47245 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=73.993s client_elapsed=74.051s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 64138 bytes (1135 packets)
+	TX: 72954487 bytes (47692 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=74.518s client_elapsed=74.576s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 64698 bytes (1145 packets)
+	TX: 73635337 bytes (48137 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=75.080s client_elapsed=75.139s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 65370 bytes (1157 packets)
+	TX: 74365147 bytes (48614 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=75.639s client_elapsed=75.697s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 65930 bytes (1167 packets)
+	TX: 75090367 bytes (49088 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=76.181s client_elapsed=76.237s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 66490 bytes (1177 packets)
+	TX: 75792637 bytes (49547 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=76.773s client_elapsed=76.829s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 67162 bytes (1189 packets)
+	TX: 76559167 bytes (50048 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=77.328s client_elapsed=77.385s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 67834 bytes (1201 packets)
+	TX: 77279797 bytes (50519 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=77.860s client_elapsed=77.917s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 68394 bytes (1211 packets)
+	TX: 77969827 bytes (50970 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=78.769s client_elapsed=78.824s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 69478 bytes (1230 packets)
+	TX: 79149517 bytes (51742 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=79.281s client_elapsed=79.335s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 70142 bytes (1241 packets)
+	TX: 79813537 bytes (52176 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=79.885s client_elapsed=79.943s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 70814 bytes (1253 packets)
+	TX: 80596897 bytes (52688 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=80.411s client_elapsed=80.469s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 71374 bytes (1263 packets)
+	TX: 81279277 bytes (53134 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=80.982s client_elapsed=81.040s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 71934 bytes (1273 packets)
+	TX: 82018267 bytes (53617 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=81.507s client_elapsed=81.565s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 72494 bytes (1283 packets)
+	TX: 82700647 bytes (54063 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=82.029s client_elapsed=82.086s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 73054 bytes (1293 packets)
+	TX: 83376907 bytes (54505 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=82.564s client_elapsed=82.622s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 73726 bytes (1305 packets)
+	TX: 84069997 bytes (54958 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=83.159s client_elapsed=83.216s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 74398 bytes (1317 packets)
+	TX: 84842647 bytes (55463 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=83.685s client_elapsed=83.743s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 74958 bytes (1327 packets)
+	TX: 85525027 bytes (55909 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=84.215s client_elapsed=84.273s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 75518 bytes (1337 packets)
+	TX: 86211997 bytes (56358 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=84.735s client_elapsed=84.793s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 76078 bytes (1347 packets)
+	TX: 86885197 bytes (56798 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=85.257s client_elapsed=85.315s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 76638 bytes (1357 packets)
+	TX: 87562987 bytes (57241 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=85.813s client_elapsed=85.862s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 77198 bytes (1367 packets)
+	TX: 88280557 bytes (57710 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=86.375s client_elapsed=86.432s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 77870 bytes (1379 packets)
+	TX: 89011897 bytes (58188 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=86.898s client_elapsed=86.956s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 78430 bytes (1389 packets)
+	TX: 89691217 bytes (58632 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=87.460s client_elapsed=87.517s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 79243 bytes (1402 packets)
+	TX: 90419497 bytes (59108 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=88.005s client_elapsed=88.062s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 79803 bytes (1412 packets)
+	TX: 91126357 bytes (59570 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=88.529s client_elapsed=88.587s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 80363 bytes (1422 packets)
+	TX: 91807207 bytes (60015 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=89.052s client_elapsed=89.110s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 80923 bytes (1432 packets)
+	TX: 92484997 bytes (60458 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=89.576s client_elapsed=89.635s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 81483 bytes (1442 packets)
+	TX: 93164317 bytes (60902 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=90.099s client_elapsed=90.157s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 82043 bytes (1452 packets)
+	TX: 93842107 bytes (61345 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=90.621s client_elapsed=90.680s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 82603 bytes (1462 packets)
+	TX: 94519897 bytes (61788 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=91.156s client_elapsed=91.214s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 83275 bytes (1474 packets)
+	TX: 95212987 bytes (62241 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=91.666s client_elapsed=91.724s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 83835 bytes (1484 packets)
+	TX: 95873947 bytes (62673 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=92.188s client_elapsed=92.247s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 84395 bytes (1494 packets)
+	TX: 96551737 bytes (63116 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=92.730s client_elapsed=92.788s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 84955 bytes (1504 packets)
+	TX: 97254007 bytes (63575 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=93.253s client_elapsed=93.311s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 85515 bytes (1514 packets)
+	TX: 97933327 bytes (64019 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=93.774s client_elapsed=93.832s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 86075 bytes (1524 packets)
+	TX: 98608057 bytes (64460 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=94.301s client_elapsed=94.357s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 86635 bytes (1534 packets)
+	TX: 99290437 bytes (64906 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=94.821s client_elapsed=94.880s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 87195 bytes (1544 packets)
+	TX: 99966697 bytes (65348 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=95.340s client_elapsed=95.399s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 87755 bytes (1554 packets)
+	TX: 100639897 bytes (65788 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=95.863s client_elapsed=95.922s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 88531 bytes (1567 packets)
+	TX: 101317687 bytes (66231 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=96.385s client_elapsed=96.444s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 89091 bytes (1577 packets)
+	TX: 101995477 bytes (66674 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=96.911s client_elapsed=96.970s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 89651 bytes (1587 packets)
+	TX: 102676327 bytes (67119 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=97.442s client_elapsed=97.501s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 90211 bytes (1597 packets)
+	TX: 103366357 bytes (67570 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=97.976s client_elapsed=98.033s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 90771 bytes (1607 packets)
+	TX: 104056387 bytes (68021 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=98.504s client_elapsed=98.562s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 91331 bytes (1617 packets)
+	TX: 104741827 bytes (68469 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=99.035s client_elapsed=99.094s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 92003 bytes (1629 packets)
+	TX: 105431857 bytes (68920 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=99.554s client_elapsed=99.613s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 92563 bytes (1639 packets)
+	TX: 106103527 bytes (69359 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=100.073s client_elapsed=100.132s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 93227 bytes (1650 packets)
+	TX: 106778345 bytes (69801 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=100.593s client_elapsed=100.652s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 93787 bytes (1660 packets)
+	TX: 107451545 bytes (70241 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=101.112s client_elapsed=101.170s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 94347 bytes (1670 packets)
+	TX: 108124745 bytes (70681 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=101.641s client_elapsed=101.699s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 94907 bytes (1680 packets)
+	TX: 108810185 bytes (71129 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=102.161s client_elapsed=102.220s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 95543 bytes (1691 packets)
+	TX: 109486505 bytes (71572 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=102.681s client_elapsed=102.740s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 96103 bytes (1701 packets)
+	TX: 110159705 bytes (72012 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=103.204s client_elapsed=103.262s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 96663 bytes (1711 packets)
+	TX: 110837495 bytes (72455 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=103.725s client_elapsed=103.783s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 97223 bytes (1721 packets)
+	TX: 111513755 bytes (72897 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=104.250s client_elapsed=104.308s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 97783 bytes (1731 packets)
+	TX: 112194605 bytes (73342 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=104.800s client_elapsed=104.858s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 98455 bytes (1743 packets)
+	TX: 112907585 bytes (73808 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=105.332s client_elapsed=105.390s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 99015 bytes (1753 packets)
+	TX: 113597615 bytes (74259 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=105.857s client_elapsed=105.916s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 99575 bytes (1763 packets)
+	TX: 114278465 bytes (74704 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=106.385s client_elapsed=106.443s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 100135 bytes (1773 packets)
+	TX: 114963905 bytes (75152 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=106.904s client_elapsed=106.963s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 100695 bytes (1783 packets)
+	TX: 115637105 bytes (75592 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=107.430s client_elapsed=107.488s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 101367 bytes (1795 packets)
+	TX: 116317955 bytes (76037 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=107.954s client_elapsed=108.013s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 101927 bytes (1805 packets)
+	TX: 116998805 bytes (76482 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=108.477s client_elapsed=108.535s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 102487 bytes (1815 packets)
+	TX: 117676595 bytes (76925 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=108.996s client_elapsed=109.054s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 103047 bytes (1825 packets)
+	TX: 118348265 bytes (77364 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=109.516s client_elapsed=109.575s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 103607 bytes (1835 packets)
+	TX: 119022995 bytes (77805 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=110.051s client_elapsed=110.106s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 104167 bytes (1845 packets)
+	TX: 119717615 bytes (78259 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=110.592s client_elapsed=110.649s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 104727 bytes (1855 packets)
+	TX: 120418355 bytes (78717 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=111.133s client_elapsed=111.190s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 105399 bytes (1867 packets)
+	TX: 121119095 bytes (79175 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=111.655s client_elapsed=111.713s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 105959 bytes (1877 packets)
+	TX: 121796885 bytes (79618 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=112.251s client_elapsed=112.310s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 106631 bytes (1889 packets)
+	TX: 122571065 bytes (80124 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=112.783s client_elapsed=112.841s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 107191 bytes (1899 packets)
+	TX: 123261095 bytes (80575 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=113.321s client_elapsed=113.379s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 107751 bytes (1909 packets)
+	TX: 123957245 bytes (81030 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=113.845s client_elapsed=113.903s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 108311 bytes (1919 packets)
+	TX: 124638095 bytes (81475 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=114.393s client_elapsed=114.451s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 108983 bytes (1931 packets)
+	TX: 125349545 bytes (81940 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=114.927s client_elapsed=114.985s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 109543 bytes (1941 packets)
+	TX: 126041105 bytes (82392 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=115.449s client_elapsed=115.508s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 110103 bytes (1951 packets)
+	TX: 126718895 bytes (82835 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=115.976s client_elapsed=116.034s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 110663 bytes (1961 packets)
+	TX: 127401275 bytes (83281 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=116.509s client_elapsed=116.568s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 111223 bytes (1971 packets)
+	TX: 128092835 bytes (83733 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=117.041s client_elapsed=117.100s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 111783 bytes (1981 packets)
+	TX: 128782865 bytes (84184 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=117.567s client_elapsed=117.625s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 112455 bytes (1993 packets)
+	TX: 129463715 bytes (84629 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=118.088s client_elapsed=118.147s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 113015 bytes (2003 packets)
+	TX: 130139975 bytes (85071 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=118.613s client_elapsed=118.672s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 113575 bytes (2013 packets)
+	TX: 130820825 bytes (85516 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=119.132s client_elapsed=119.191s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 114135 bytes (2023 packets)
+	TX: 131495555 bytes (85957 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=119.672s client_elapsed=119.730s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 114695 bytes (2033 packets)
+	TX: 132194765 bytes (86414 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=120.208s client_elapsed=120.266s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 115255 bytes (2043 packets)
+	TX: 132889385 bytes (86868 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+
+experiment_t=120.731s client_elapsed=120.789s position=(65.0, 45.0, 0.0) iw_exit=0
+Connected to 02:00:00:00:01:02 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2462.0
+	RX: 116019 bytes (2054 packets)
+	TX: 133241285 bytes (87098 packets)
+	signal: -36 dBm
+	rx bitrate: 54.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100

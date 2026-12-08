@@ -1,0 +1,11 @@
+Connected to 02:00:00:00:01:01 (on sta1-wlan0)
+	SSID: CampusWiFi
+	freq: 2412.0
+	RX: 34440 bytes (578 packets)
+	TX: 1413 bytes (13 packets)
+	signal: -36 dBm
+	rx bitrate: 1.0 MBit/s
+	tx bitrate: 24.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100

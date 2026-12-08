@@ -1,0 +1,17 @@
+h1$ curl --fail --show-error --silent --location --connect-timeout 10 --max-time 30 -I https://campus-network-portal.onrender.com
+HTTP/2 200 
+date: Tue, 08 Dec 2026 15:05:11 GMT
+content-type: text/html; charset=utf-8
+cache-control: public, max-age=0, s-maxage=300
+etag: W/"dc2d7caa027b388c95591c33cc1b8db8"
+last-modified: Tue, 08 Dec 2026 14:46:18 UTC
+rndr-id: 4c7283a9-7998-4019
+server: cloudflare
+strict-transport-security: max-age=315360000; includeSubdomains; preload
+vary: Accept-Encoding
+vary: Accept-Encoding
+x-content-type-options: nosniff
+cf-cache-status: EXPIRED
+cf-ray: a66caab6294925e0-BLR
+alt-svc: h3=":443"; ma=86400
+

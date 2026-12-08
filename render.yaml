@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: ajesh-campus-network-portal
+    runtime: static
+    rootDir: task3/website
+    buildCommand: ""
+    staticPublishPath: .

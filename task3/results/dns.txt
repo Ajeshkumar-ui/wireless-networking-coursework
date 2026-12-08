@@ -1,0 +1,7 @@
+h1$ getent ahostsv4 campus-network-portal.onrender.com
+216.24.57.18    STREAM gcp-us-west1-1.origin.onrender.com.cdn.cloudflare.net
+216.24.57.18    DGRAM  
+216.24.57.18    RAW    
+216.24.57.16    STREAM 
+216.24.57.16    DGRAM  
+216.24.57.16    RAW    

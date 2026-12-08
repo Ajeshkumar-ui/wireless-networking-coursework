@@ -1,0 +1,9 @@
+Name,IP Address,Room,MAC
+h1,172.16.0.1/16,Lecture Room A,02:00:00:00:02:01
+h2,172.16.0.2/16,Lecture Room B,02:00:00:00:02:02
+h3,172.16.0.3/16,Lecture Room C,02:00:00:00:02:03
+h4,172.16.0.4/16,Lecture Room D,02:00:00:00:02:04
+h5,172.16.0.5/16,Lecture Room E,02:00:00:00:02:05
+h6,172.16.0.6/16,Lecture Room F,02:00:00:00:02:06
+server1,172.16.0.101/16,Server Room,02:00:00:00:02:07
+server2,172.16.0.102/16,Server Room,02:00:00:00:02:08

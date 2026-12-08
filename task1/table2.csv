@@ -1,0 +1,2 @@
+Name,Start Location,End Location,Start Time s,End Time s,min_v,max_v,Prescribed mean speed m/s
+STA1,"25,45,0","65,45,0",10,20,1,5,4
